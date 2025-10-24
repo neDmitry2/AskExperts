@@ -1,0 +1,130 @@
+.about {
+    padding: 4rem 2rem;
+    background-color: #fdfdfd;
+    overflow: hidden;
+}
+
+.about__container {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about__content {
+    flex-basis: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.about__image-wrapper {
+    flex-basis: 55%;
+    position: relative;
+}
+
+.about__image {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+}
+
+.about__title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1b1b1b;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.about__subtitle {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #6a9f42;
+    margin-bottom: 1rem;
+}
+
+.about__text {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.about__contacts {
+    margin-bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.about__contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about__contact-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.about__contact-link {
+    color: #333;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.about__button {
+    display: inline-block;
+    background-color: #2b2b2b;
+    color: #fff;
+    padding: 0.9rem 1.8rem;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    font-family: 'Cabin', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.about__button:hover {
+    background-color: #111;
+}
+
+@media (max-width: 768px) {
+    .about {
+        padding: 2rem 1.5rem;
+    }
+
+    .about__container {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .about__content,
+    .about__image-wrapper {
+        flex-basis: auto;
+    }
+
+    .about__content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .about__title {
+        font-size: 1.8rem;
+    }
+
+    .about__subtitle {
+        font-size: 1rem;
+    }
+
+    .about__text {
+        font-size: 0.9rem;
+    }
+}

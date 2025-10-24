@@ -1,0 +1,100 @@
+.banner {
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    overflow: hidden;
+}
+
+.banner__text {
+    flex-basis: 45%;
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    max-width: 500;
+}
+
+.banner__image {
+    flex-basis: 55%;
+    height: 100%;
+}
+
+.banner__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.banner__overlay-text {
+    text-align: left;
+    color: white;
+}
+
+.banner__overlay-text h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.banner__overlay-text p {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.banner__badge {
+    display: inline-block;
+    background-color: #FFC73A;
+    color: #000;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 0.1rem 0.6rem;
+    border-radius: 50px;
+    text-transform: uppercase;
+    font-family: 'Lato', sans-serif;
+}
+
+@media (max-width: 768px) {
+    
+    .banner {
+        flex-direction: column-reverse;
+        height: auto;
+    }
+
+    .banner__text {
+        flex-basis: auto;
+        padding: 2rem 1.5rem;
+        max-width: none;
+    }
+
+    .banner__image {
+        flex-basis: auto;
+        height: 300px;
+    }
+
+    .banner__overlay-text {
+        text-align: center;
+    }
+
+    .banner__overlay-text h1 {
+        font-size: 2rem;
+    }
+
+    .banner__overlay-text h1 br {
+        display: none;
+    }
+
+    .banner__overlay-text p {
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 1.5rem;
+    }
+}

@@ -1,0 +1,34 @@
+.nav {}
+
+.nav__list {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav__link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: black;
+}
+
+.nav__link::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    border: 2px solid currentColor;
+    background: transparent;
+}
+
+.nav__link_active {
+    color: aquamarine;
+    font-weight: 500;
+}
+
+.nav__link_active::before {
+    background: currentColor;
+    border-color: currentColor;
+}

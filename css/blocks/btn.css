@@ -1,0 +1,42 @@
+.btn {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    gap: 0.5rem;
+    outline: none;
+    padding: 0.5rem 1rem;
+    border-radius: 40px;
+}
+
+.btn__icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn__icon img {
+    width: 24px;
+    height: 24px;
+}
+
+.btn__text {
+    color: #333;
+    font-size: 1.1rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.btn p {
+    font-size: 1rem;
+}
+
+.btn .icon {
+    width: 44px;
+    height: 44px;
+}

@@ -1,0 +1,94 @@
+.services {
+    padding: 60px 20px;
+    background-color: #fcfcfc;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.services__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services__badge {
+    display: inline-block;
+    background-color: #70c174;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.services__heading {
+    font-size: 2.5rem;
+    font-family: 'Cabin', sans-serif;
+    margin: 20px 0 40px;
+    color: #333;
+}
+
+.services-slider-wrapper {
+    position: relative;
+}
+
+.services-slider-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    border: 1px solid #eee;
+    transition: transform 0.3s ease;
+    min-width: calc((100% - 40px) / 3);
+}
+
+.service-card__img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-card__title {
+    font-family: 'Cabin', sans-serif;
+    font-size: 1.25rem;
+    margin: 15px 20px 10px;
+    color: #222;
+}
+
+.service-card__text {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0 20px 20px;
+    line-height: 1.5;
+}
+
+.service-card__btn {
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    background: #f1f1f1;
+    color: #333;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin: 0 20px 20px;
+    cursor: pointer;
+}
+
+.service-card__btn:hover {
+    background: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+    .service-card {
+        min-width: calc((100% - 20px) / 2);
+    }
+}

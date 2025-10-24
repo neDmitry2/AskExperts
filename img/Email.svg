@@ -1,0 +1,7 @@
+<svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="22.5" cy="22.5" r="22.5" fill="#FFF3D6"/>
+<path d="M32.0621 16L23.0621 24L14.0621 16" stroke="#C7981F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.0621 16H32.0621V28C32.0621 28.1907 32.2018 28.8652 32.0621 29C31.9224 29.1348 31.2596 29 31.0621 29H15.0621C14.8645 29 14.2018 29.1348 14.0621 29C13.9224 28.8652 14.0621 28.1907 14.0621 28V16Z" stroke="#C7981F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.0621 23L14.0621 29" stroke="#C7981F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.0621 29L24.0621 23" stroke="#C7981F" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
